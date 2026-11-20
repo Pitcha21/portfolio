@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Oussama Gattaoui — Portfolio</title>
-  <meta name="description" content="Data Science Data Engineer & AI Enthusiast — editorial luxury meets technical precision. Pichalyze + security engineering projects." />
+  <meta name="description" content="Data Science &amp; AI engineering student and Data Engineer — editorial luxury meets technical precision. Pichalyze SaaS, medical imaging AI, and security engineering projects." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -283,6 +283,7 @@
 
     @media (max-width: 860px){
       .nav-links{ display:none; }
+      .mobile-panel .nav-links{ display:flex; }
       .burger{ display:flex; }
       .brand small{ display:none; }
     }
@@ -1363,7 +1364,7 @@
           </div>
 
           <div class="reveal reveal--left" style="--i:1">
-              <div class="typewriter" aria-label="Data Science · Data Engineer · AI Enthusiast">
+            <div class="typewriter" aria-label="Data Science · Data Engineer · AI Enthusiast">
               <span id="typewriterText"></span>
               <span class="caret" aria-hidden="true"></span>
             </div>
@@ -1371,7 +1372,7 @@
 
           <div class="reveal reveal--left" style="--i:2">
             <p class="hero-desc">
-              I don't just study software — I build and ship it. Student from Morocco who built a complete commercial SaaS product from scratch: desktop app, payment system, webhook server, landing page, database. All alone. All in production.
+              Fourth-year Data Science &amp; AI engineering student from Morocco. I build things end to end: a freemium SaaS with paying subscribers, and an AI diagnostic assistant built during a medical imaging internship. Looking for a data science or data engineering internship.
             </p>
           </div>
 
@@ -1392,22 +1393,10 @@
           </div>
 
           <div class="metrics" aria-label="Metrics">
-            <div class="metric">
-              <strong>1</strong>
-              <span>Shipped Product</span>
-            </div>
-            <div class="metric">
-              <strong>6+</strong>
-              <span>Technologies</span>
-            </div>
-            <div class="metric">
-              <strong>30+</strong>
-              <span>App Features</span>
-            </div>
-            <div class="metric">
-              <strong>$0</strong>
-              <span>Monthly Infrastructure</span>
-            </div>
+            <div class="metric"><strong>17</strong><span>Active Subscribers</span></div>
+            <div class="metric"><strong>35%</strong><span>Free-to-Paid Conversion</span></div>
+            <div class="metric"><strong>98%</strong><span>Brain MRI Accuracy</span></div>
+            <div class="metric"><strong>$0</strong><span>Monthly Infrastructure</span></div>
           </div>
         </aside>
       </div>
@@ -1431,7 +1420,7 @@
               <div class="info-rows" aria-label="Profile info">
                 <div class="info-row"><b>Location</b><span>Rabat-Sale, Morocco</span></div>
                 <div class="info-row"><b>Status</b><span class="avail">Available ✓</span></div>
-                <div class="info-row"><b>Focus</b><span>Data Science + Data Engineering</span></div>
+                <div class="info-row"><b>Focus</b><span>Data Science + Data Engineering + AI</span></div>
                 <div class="info-row"><b>Email</b><span>gattaouioussama@gmail.com</span></div>
               </div>
             </div>
@@ -1439,10 +1428,13 @@
 
           <div class="about-text reveal reveal--right" style="--i:2">
             <p>
-              I'm a Computer Science engineering student at ENSAM Rabat, Morocco. Most students spend their years doing assignments. I spent mine building a real commercial product that real people pay for.
+              I'm a fourth-year Data Science &amp; AI engineering student at ENSAM Rabat, Morocco. Most students spend their years doing assignments. I spent mine building a real commercial product that real people pay for.
             </p>
             <p>
               Pichalyze is a full-stack SaaS I designed, engineered, and deployed entirely alone — a Windows desktop application, a React landing page deployed on Cloudflare Workers, a Flask webhook server running on Hugging Face Spaces inside Docker, a PostgreSQL database on Neon, and a complete Gumroad payment integration with automatic user management. Every component. Every line. Every deployment decision.
+            </p>
+            <p>
+              In summer 2026 I interned in medical imaging at GST (formerly CHU Ibn Sina), where I built a cascade of three CNNs (DenseNet121) that routes chest X-rays and brain MRIs to specialist models, with Grad-CAM explainability and PDF reports.
             </p>
             <div class="about-quote">
               I didn't wait to be hired to gain experience. I built something real, solved real problems, and shipped it to paying customers.
@@ -1485,16 +1477,13 @@
 
           <article class="skill-card reveal" style="--i:2">
             <div class="skill-top">
-              <div class="skill-icon" aria-hidden="true">🧩</div>
-              <div class="skill-name">Desktop Development</div>
+              <div class="skill-icon" aria-hidden="true">🤖</div>
+              <div class="skill-name">ML &amp; AI</div>
             </div>
-            <div class="skill-desc">Reliable Windows desktop engineering.</div>
-            <div class="tag-row" aria-label="Desktop technologies">
-              <span class="tag">PyQt5</span>
-              <span class="tag">Qt Widgets</span>
-              <span class="tag">Custom Paint Events</span>
-              <span class="tag">Fernet AES-128 encryption</span>
-              <span class="tag">PyInstaller builds</span>
+            <div class="skill-desc">Models that are evaluated, explained and shipped.</div>
+            <div class="tag-row">
+              <span class="tag">scikit-learn</span><span class="tag">TensorFlow/Keras</span><span class="tag">CNNs</span>
+              <span class="tag">Transfer learning</span><span class="tag">Grad-CAM</span><span class="tag">Q-Learning</span>
             </div>
           </article>
 
@@ -1516,7 +1505,7 @@
           <article class="skill-card reveal" style="--i:4">
             <div class="skill-top">
               <div class="skill-icon" aria-hidden="true">🧠</div>
-              <div class="skill-name">Backend & APIs</div>
+              <div class="skill-name">Backend &amp; APIs</div>
             </div>
             <div class="skill-desc">APIs, Docker, and robust integrations.</div>
             <div class="tag-row" aria-label="Backend technologies">
@@ -1589,13 +1578,14 @@
                   <a class="chip-btn chip-btn--primary" href="https://pichalyze-landing-now.gattaouioussama.workers.dev/" target="_blank" rel="noreferrer">
                     Live Site ↗
                   </a>
-                  <a class="chip-btn" href="https://github.com/OUSSAMA-GATTAOUI" target="_blank" rel="noreferrer">
+                  <!-- TODO: confirm this is your actual releases URL -->
+                  <a class="chip-btn" href="https://github.com/OUSSAMA-GATTAOUI/Pichalyze/releases/latest" target="_blank" rel="noreferrer">
                     Download ↗
                   </a>
                 </div>
 
                 <p class="featured-desc">
-                  A complete commercial SaaS product built entirely alone. Professional data analysis desktop app for Windows with freemium model, automatic payment-to-upgrade pipeline, and a full web presence. Every single component — designed, built, and maintained by me.
+                  A complete commercial SaaS product built entirely alone. Professional data analysis desktop app for Windows with freemium model, automatic payment-to-upgrade pipeline, and a full web presence. 17 active subscribers and 35% free-to-paid conversion in the first 30 days. Every single component — designed, built, and maintained by me.
                 </p>
 
                 <div class="diagram" aria-label="Architecture diagram">
@@ -1673,7 +1663,7 @@
             <article class="proj tilt-card reveal" style="--i:3" aria-label="DevOps and Infrastructure project">
               <div class="tilt-card-inner">
                 <div class="proj-top">
-                  <div class="proj-label">DevOps & Infrastructure</div>
+                  <div class="proj-label">DevOps &amp; Infrastructure</div>
                   <h4>Zero-Cost Production Stack</h4>
                 </div>
                 <div class="proj-desc">
@@ -1693,6 +1683,48 @@
                   <span>GitHub</span>
                   <span>Neon</span>
                   <span>UptimeRobot</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj tilt-card reveal" style="--i:4" aria-label="Medical imaging project">
+              <div class="tilt-card-inner">
+                <div class="proj-top">
+                  <div class="proj-label">Medical Imaging · AI</div>
+                  <h4>AI Diagnostic Assistant</h4>
+                </div>
+                <div class="proj-desc">
+                  A cascade of 3 CNNs built during my internship at GST (formerly CHU Ibn Sina). A router model identifies the image type and sends it to the right specialist, or rejects it if out of scope.
+                </div>
+                <ul class="proj-features">
+                  <li><i>→</i> Chest X-ray classifier: 93.1% accuracy (4 classes)</li>
+                  <li><i>→</i> Brain MRI classifier: 98.0% accuracy (4 classes)</li>
+                  <li><i>→</i> Independent evaluation and shortcut-learning analysis</li>
+                  <li><i>→</i> Grad-CAM maps and exportable PDF report</li>
+                </ul>
+                <div class="proj-stack">
+                  <span>TensorFlow/Keras</span><span>DenseNet121</span><span>Grad-CAM</span><span>Streamlit</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="proj tilt-card reveal" style="--i:5" aria-label="Risk Intelligence Engine">
+              <div class="tilt-card-inner">
+                <div class="proj-top">
+                  <div class="proj-label">Machine Learning</div>
+                  <h4>Risk Intelligence Engine</h4>
+                </div>
+                <div class="proj-desc">
+                  An AI dashboard for industrial operations that predicts machine failures and recommends actions, combining Gradient Boosting with a Q-Learning agent.
+                </div>
+                <ul class="proj-features">
+                  <li><i>→</i> 89% validation accuracy on 7 industrial sensors</li>
+                  <li><i>→</i> Q-Learning agent trained over 2,000 episodes</li>
+                  <li><i>→</i> Auto-detects French/English CSV columns</li>
+                  <li><i>→</i> PDF report with priority actions in under 30 seconds</li>
+                </ul>
+                <div class="proj-stack">
+                  <span>Python</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span>
                 </div>
               </div>
             </article>
@@ -1785,7 +1817,7 @@
     (function(){
       const nav = document.getElementById('nav');
 
-      // Navbar frosted effect on scroll (allowed scroll listener).
+      // Navbar frosted effect on scroll
       const onScroll = () => {
         const y = window.scrollY || 0;
         nav.classList.toggle('nav--scrolled', y > 16);
@@ -1814,7 +1846,7 @@
         a.addEventListener('click', () => setOpen(false));
       });
 
-      // Custom cursor: dot follows instantly; ring lags with easing (requestAnimationFrame)
+      // Custom cursor: dot follows instantly; ring lags with easing
       const dot = document.getElementById('cursorDot');
       const ring = document.getElementById('cursorRing');
       const isFinePointer = window.matchMedia && window.matchMedia('(pointer:fine)').matches;
@@ -1860,7 +1892,7 @@
       }, { threshold: 0.14, rootMargin: '0px 0px -18% 0px' });
       revealEls.forEach(el => io.observe(el));
 
-      // Typewriter effect (setInterval, character-by-character)
+      // Typewriter effect
       const typeEl = document.getElementById('typewriterText');
       const fullText = 'Data Science · Data Engineer · AI Enthusiast';
       if(typeEl){
@@ -1874,20 +1906,9 @@
           }
         };
         const timer = setInterval(tick, 45);
-
-        // Restart on visibility for nicer first paint
-        const hero = document.getElementById('hero');
-        const restart = () => {
-          if(!hero) return;
-          const r = hero.getBoundingClientRect();
-          const inView = r.top < window.innerHeight * 0.65 && r.bottom > 0;
-          if(!inView) return;
-          // Only restart if user scrolled past and came back
-        };
-        document.addEventListener('visibilitychange', restart);
       }
 
-      // 3D tilt on project cards (mousemove + CSS transform)
+      // 3D tilt on project cards
       function attachTilt(el){
         const inner = el.querySelector('.tilt-card-inner');
         if(!inner) return;
@@ -1914,4 +1935,3 @@
   </script>
 </body>
 </html>
-
